@@ -1,0 +1,5 @@
+Welcome to the com.llamalab.automate_Macro wiki!
+
+Automateをインストールしてマクロを動かそう。
+
+com.llamalab.automate_Macroはテザリングのマクロのみで、別な製作者様のAutomateをGoogleプレイストアからインストールする必要があります。
